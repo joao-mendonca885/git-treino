@@ -2,3 +2,5 @@
 Praticar git e github
 
 Editando este file.
+
+Melhorando o readme
